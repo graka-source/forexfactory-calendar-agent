@@ -1,0 +1,42 @@
+[
+  {
+    "title": "ISM Manufacturing PMI",
+    "country": "USD",
+    "date": "2026-08-03T10:00:00-04:00",
+    "impact": "High",
+    "forecast": "54.0",
+    "previous": "53.3"
+  },
+  {
+    "title": "German Retail Sales m/m",
+    "country": "EUR",
+    "date": "2026-08-03T02:00:00-04:00",
+    "impact": "Low",
+    "forecast": "-0.4%",
+    "previous": "1.1%"
+  },
+  {
+    "title": "Non-Farm Employment Change",
+    "country": "USD",
+    "date": "2026-08-07T08:30:00-04:00",
+    "impact": "High",
+    "forecast": "88K",
+    "previous": "57K"
+  },
+  {
+    "title": "Bank Holiday",
+    "country": "CAD",
+    "date": "2026-08-03T08:00:00-04:00",
+    "impact": "Holiday",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "JOLTS Job Openings",
+    "country": "USD",
+    "date": "2026-08-04T10:00:00-04:00",
+    "impact": "Medium",
+    "forecast": "7.42M",
+    "previous": "7.59M"
+  }
+]

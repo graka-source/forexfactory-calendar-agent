@@ -1,0 +1,47 @@
+{
+  "data": {
+    "event_id": 141585,
+    "specs": [
+      {
+        "order": -10,
+        "title": "Source",
+        "html": "<a rel=\"nofollow noopener\" target=\"_blank\" href=\"https://www.ismworld.org/\">Institute for Supply Management</a> (<a href=\"https://www.ismworld.org/latest\">latest release</a>)"
+      },
+      {
+        "order": 10,
+        "title": "Measures",
+        "html": "Level of a diffusion index based on surveyed purchasing managers in the manufacturing industry;"
+      },
+      {
+        "order": 21,
+        "title": "Usual Effect",
+        "html": "'Actual' greater than 'Forecast' is good for currency;"
+      },
+      {
+        "order": 60,
+        "title": "Why Traders<br>Care",
+        "html": "It's a leading indicator of economic health &ndash; businesses react quickly to market conditions;"
+      }
+    ],
+    "history": {
+      "events": [
+        {
+          "event_id": 141584,
+          "date": "Jul 1, 2026",
+          "actual": "53.3",
+          "previous": "52.8",
+          "revision": "",
+          "forecast": "53.0"
+        },
+        {
+          "event_id": 141583,
+          "date": "Jun 1, 2026",
+          "actual": "52.8",
+          "previous": "52.1",
+          "revision": "",
+          "forecast": "52.4"
+        }
+      ]
+    }
+  }
+}
