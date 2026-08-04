@@ -115,8 +115,8 @@ Farba ikonky v stlpci *Impact* na webe zodpoveda hodnote v nastrojoch:
 ## Instalacia
 
 ```bash
-git clone <URL tohto repozitara>
-cd forexfactory-agent
+git clone https://github.com/graka-source/forexfactory-calendar-agent.git
+cd forexfactory-calendar-agent
 
 python -m venv .venv
 # Windows:
@@ -197,7 +197,7 @@ python -m ff_agent.mcp_server --http   # streamable HTTP
 ## Testy
 
 ```bash
-pytest                 # 56 offline testov (fixtures, bez siete a bez LLM)
+pytest                 # 61 offline testov (fixtures, bez siete a bez LLM)
 pytest -m live         # zive testy proti realnemu ForexFactory (treba internet)
 ```
 
