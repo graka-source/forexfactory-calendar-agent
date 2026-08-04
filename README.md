@@ -1,6 +1,6 @@
 # ForexFactory Calendar Agent
 
-**Domaca uloha - kurz AI Developer**
+
 Agent postaveny na **LangGraph**, ktory odpoveda na otazky o ekonomickom kalendari
 zo stranky [forexfactory.com](https://www.forexfactory.com/calendar). Nastroje nie su
 "framework-specific" - su vystavene cez **MCP (Model Context Protocol)**, takze ich vie
